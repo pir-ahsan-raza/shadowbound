@@ -26,3 +26,5 @@ Thumbs.db
 *.tmp
 *.bak
 *.old
+config.bat
+node_modules
